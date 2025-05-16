@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "300651229224",
+    "project_id": "adlab-38094",
+    "storage_bucket": "adlab-38094.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:300651229224:android:286cf8bb4355725c97051d",
+        "android_client_info": {
+          "package_name": "nexus.mobile"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAR9nLt-I1_Jx0Dbn7a3C5nCUSHOSnkyI8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

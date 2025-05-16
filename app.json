@@ -1,0 +1,48 @@
+{
+  "expo": {
+    "name": "Nexus_Mobile_Individual",
+    "slug": "Nexus_Mobile_Individual",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "myapp",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#ffffff",
+        "windowSoftInputMode": "adjustPan"
+      },
+      "package": "com.rine23.Nexus_Mobile_Individual"
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "static"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/splash.png",           // ✅ Add your image here
+          "imageWidth": 200,
+          "resizeMode": "contain",
+          "backgroundColor": "#ffffff"
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "extra": {
+      "router": {
+        "origin": false
+      },
+      "eas": {
+        "projectId": "b0b5e727-102b-485d-9af0-c19d8fd2b2f0"
+      }
+    }
+  }
+}
