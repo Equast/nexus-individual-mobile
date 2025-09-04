@@ -1,3 +1,4 @@
+// app/index.tsx
 import { useRouter, useRootNavigationState } from 'expo-router';
 import { useEffect, useState } from 'react';
 import { onAuthStateChanged } from 'firebase/auth';

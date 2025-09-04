@@ -1,3 +1,4 @@
+// app/(auth)/index.tsx
 import { Text, TouchableOpacity, View, SafeAreaView } from 'react-native';
 import { useRouter } from 'expo-router';
 import { StatusBar } from 'expo-status-bar';
